@@ -1,0 +1,412 @@
+{"id": 1, "competition_id": 1, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 2, "competition_id": 1, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 3, "competition_id": 1, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 4, "competition_id": 2, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 5, "competition_id": 2, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 6, "competition_id": 2, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 7, "competition_id": 2, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 8, "competition_id": 2, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 9, "competition_id": 2, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 10, "competition_id": 2, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 11, "competition_id": 2, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 12, "competition_id": 2, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 13, "competition_id": 2, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 14, "competition_id": 2, "name": "2015", "year": 2015, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 15, "competition_id": 2, "name": "2014", "year": 2014, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 16, "competition_id": 2, "name": "2013", "year": 2013, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 17, "competition_id": 2, "name": "2012", "year": 2012, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 18, "competition_id": 2, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 19, "competition_id": 2, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 20, "competition_id": 2, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 21, "competition_id": 2, "name": "2005", "year": 2005, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 22, "competition_id": 3, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 23, "competition_id": 3, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 24, "competition_id": 3, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 25, "competition_id": 3, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 26, "competition_id": 3, "name": "2013", "year": 2013, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 27, "competition_id": 3, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 28, "competition_id": 3, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 29, "competition_id": 4, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 30, "competition_id": 4, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 31, "competition_id": 4, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 32, "competition_id": 4, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 33, "competition_id": 4, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 34, "competition_id": 4, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 35, "competition_id": 5, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 36, "competition_id": 5, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 37, "competition_id": 5, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 38, "competition_id": 5, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 39, "competition_id": 5, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 40, "competition_id": 5, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 41, "competition_id": 5, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 42, "competition_id": 5, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 43, "competition_id": 5, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 44, "competition_id": 5, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 45, "competition_id": 5, "name": "2015", "year": 2015, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 46, "competition_id": 5, "name": "2014", "year": 2014, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 47, "competition_id": 5, "name": "2013", "year": 2013, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 48, "competition_id": 5, "name": "2012", "year": 2012, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 49, "competition_id": 5, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 50, "competition_id": 5, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 51, "competition_id": 5, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 52, "competition_id": 6, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 53, "competition_id": 6, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 54, "competition_id": 6, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 55, "competition_id": 6, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 56, "competition_id": 6, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 57, "competition_id": 6, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 58, "competition_id": 6, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 59, "competition_id": 6, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 60, "competition_id": 6, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 61, "competition_id": 6, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 62, "competition_id": 6, "name": "2014", "year": 2014, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 63, "competition_id": 6, "name": "2013", "year": 2013, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 64, "competition_id": 6, "name": "2012", "year": 2012, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 65, "competition_id": 6, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 66, "competition_id": 6, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 67, "competition_id": 6, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 68, "competition_id": 7, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 69, "competition_id": 7, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 70, "competition_id": 7, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 71, "competition_id": 7, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 72, "competition_id": 7, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 73, "competition_id": 7, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 74, "competition_id": 8, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 75, "competition_id": 8, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 76, "competition_id": 8, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 77, "competition_id": 8, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 78, "competition_id": 8, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 79, "competition_id": 8, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 80, "competition_id": 8, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 81, "competition_id": 9, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 82, "competition_id": 9, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 83, "competition_id": 9, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 84, "competition_id": 9, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 85, "competition_id": 9, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 86, "competition_id": 9, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 87, "competition_id": 9, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 88, "competition_id": 9, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 89, "competition_id": 10, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 90, "competition_id": 10, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 91, "competition_id": 10, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 92, "competition_id": 10, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 93, "competition_id": 10, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 94, "competition_id": 10, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 95, "competition_id": 10, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 96, "competition_id": 10, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 97, "competition_id": 10, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 98, "competition_id": 10, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 99, "competition_id": 10, "name": "2015", "year": 2015, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 100, "competition_id": 10, "name": "2014", "year": 2014, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 101, "competition_id": 10, "name": "2013", "year": 2013, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 102, "competition_id": 10, "name": "2009", "year": 2009, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 103, "competition_id": 10, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 104, "competition_id": 10, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 105, "competition_id": 10, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 106, "competition_id": 10, "name": "2005", "year": 2005, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 107, "competition_id": 11, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 108, "competition_id": 11, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 109, "competition_id": 11, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 110, "competition_id": 11, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 111, "competition_id": 11, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 112, "competition_id": 11, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 113, "competition_id": 11, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 114, "competition_id": 11, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 115, "competition_id": 11, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 116, "competition_id": 11, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 117, "competition_id": 11, "name": "2005", "year": 2005, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 118, "competition_id": 12, "name": "2012", "year": 2012, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 119, "competition_id": 12, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 120, "competition_id": 13, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 121, "competition_id": 13, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 122, "competition_id": 13, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 123, "competition_id": 13, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 124, "competition_id": 13, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 125, "competition_id": 13, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 126, "competition_id": 13, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 127, "competition_id": 13, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 128, "competition_id": 13, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 129, "competition_id": 13, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 130, "competition_id": 13, "name": "2015", "year": 2015, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 131, "competition_id": 13, "name": "2014", "year": 2014, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 132, "competition_id": 13, "name": "2013", "year": 2013, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 133, "competition_id": 13, "name": "2009", "year": 2009, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 134, "competition_id": 13, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 135, "competition_id": 13, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 136, "competition_id": 13, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 137, "competition_id": 13, "name": "2005", "year": 2005, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 138, "competition_id": 14, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 139, "competition_id": 14, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 140, "competition_id": 14, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 141, "competition_id": 14, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 142, "competition_id": 14, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 143, "competition_id": 14, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 144, "competition_id": 14, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 145, "competition_id": 14, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 146, "competition_id": 14, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 147, "competition_id": 14, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 148, "competition_id": 14, "name": "2015", "year": 2015, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 149, "competition_id": 14, "name": "2014", "year": 2014, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 150, "competition_id": 14, "name": "2013", "year": 2013, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 151, "competition_id": 14, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 152, "competition_id": 14, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 153, "competition_id": 14, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 154, "competition_id": 15, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 155, "competition_id": 16, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 156, "competition_id": 16, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 157, "competition_id": 16, "name": "2015", "year": 2015, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 158, "competition_id": 16, "name": "2014", "year": 2014, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 159, "competition_id": 16, "name": "2013", "year": 2013, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 160, "competition_id": 16, "name": "2012", "year": 2012, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 161, "competition_id": 17, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 162, "competition_id": 17, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 163, "competition_id": 17, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 164, "competition_id": 18, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 165, "competition_id": 18, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 166, "competition_id": 18, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 167, "competition_id": 18, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 168, "competition_id": 18, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 169, "competition_id": 18, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 170, "competition_id": 18, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 171, "competition_id": 18, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 172, "competition_id": 18, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 173, "competition_id": 18, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 174, "competition_id": 18, "name": "2015", "year": 2015, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 175, "competition_id": 18, "name": "2014", "year": 2014, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 176, "competition_id": 18, "name": "2013", "year": 2013, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 177, "competition_id": 18, "name": "2012", "year": 2012, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 178, "competition_id": 18, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 179, "competition_id": 18, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 180, "competition_id": 18, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 181, "competition_id": 19, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 182, "competition_id": 19, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 183, "competition_id": 19, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 184, "competition_id": 19, "name": "2005", "year": 2005, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 185, "competition_id": 20, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 186, "competition_id": 20, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 187, "competition_id": 20, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 188, "competition_id": 20, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 189, "competition_id": 20, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 190, "competition_id": 20, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 191, "competition_id": 20, "name": "2014", "year": 2014, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 192, "competition_id": 20, "name": "2012", "year": 2012, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 193, "competition_id": 20, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 194, "competition_id": 20, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 195, "competition_id": 20, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 196, "competition_id": 21, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 197, "competition_id": 21, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 198, "competition_id": 22, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 199, "competition_id": 22, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 200, "competition_id": 22, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 201, "competition_id": 22, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 202, "competition_id": 23, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 203, "competition_id": 23, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 204, "competition_id": 23, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 205, "competition_id": 23, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 206, "competition_id": 23, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 207, "competition_id": 23, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 208, "competition_id": 24, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 209, "competition_id": 24, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 210, "competition_id": 24, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 211, "competition_id": 24, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 212, "competition_id": 24, "name": "2015", "year": 2015, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 213, "competition_id": 24, "name": "2008", "year": 2008, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 214, "competition_id": 24, "name": "2007", "year": 2007, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 215, "competition_id": 24, "name": "2006", "year": 2006, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 216, "competition_id": 24, "name": "2005", "year": 2005, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 217, "competition_id": 25, "name": "2025 / 2026", "year": 2025, "season_number": 7, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 218, "competition_id": 25, "name": "2024 / 2025", "year": 2024, "season_number": 6, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 219, "competition_id": 25, "name": "2023 / 2024", "year": 2023, "season_number": 5, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 220, "competition_id": 25, "name": "2021 / 2022", "year": 2021, "season_number": 4, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 221, "competition_id": 25, "name": "2020 / 2021", "year": 2020, "season_number": 3, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 222, "competition_id": 25, "name": "2019 / 2020", "year": 2019, "season_number": 2, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 223, "competition_id": 25, "name": "2018 / 2019", "year": 2018, "season_number": 1, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 225, "competition_id": 26, "name": "2024 / 2025", "year": 2024, "season_number": 2, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 226, "competition_id": 26, "name": "2023 / 2024", "year": 2023, "season_number": 1, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 227, "competition_id": 27, "name": "2025 / 2026", "year": 2025, "season_number": 6, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 228, "competition_id": 27, "name": "2024 / 2025", "year": 2024, "season_number": 5, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 229, "competition_id": 27, "name": "2023 / 2024", "year": 2023, "season_number": 4, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 230, "competition_id": 27, "name": "2021 / 2022", "year": 2021, "season_number": 3, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 231, "competition_id": 27, "name": "2020 / 2021", "year": 2020, "season_number": 2, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 232, "competition_id": 27, "name": "2019 / 2020", "year": 2019, "season_number": 1, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 233, "competition_id": 28, "name": "2025 / 2026", "year": 2025, "season_number": 4, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 234, "competition_id": 28, "name": "2024 / 2025", "year": 2024, "season_number": 3, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 235, "competition_id": 28, "name": "2023 / 2024", "year": 2023, "season_number": 2, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 236, "competition_id": 28, "name": "2021 / 2022", "year": 2021, "season_number": 1, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 237, "competition_id": 29, "name": "2025 / 2026", "year": 2025, "season_number": 8, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 238, "competition_id": 29, "name": "2024 / 2025", "year": 2024, "season_number": 7, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 239, "competition_id": 29, "name": "2023 / 2024", "year": 2023, "season_number": 6, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 240, "competition_id": 29, "name": "2021 / 2022", "year": 2021, "season_number": 5, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 241, "competition_id": 29, "name": "2020 / 2021", "year": 2020, "season_number": 4, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 242, "competition_id": 29, "name": "2019 / 2020", "year": 2019, "season_number": 3, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 243, "competition_id": 29, "name": "2018 / 2019", "year": 2018, "season_number": 2, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 244, "competition_id": 29, "name": "2017 / 2018", "year": 2017, "season_number": 1, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 245, "competition_id": 30, "name": "2025 / 2026", "year": 2025, "season_number": 6, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 246, "competition_id": 30, "name": "2024 / 2025", "year": 2024, "season_number": 5, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 247, "competition_id": 30, "name": "2023 / 2024", "year": 2023, "season_number": 4, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 248, "competition_id": 30, "name": "2021 / 2022", "year": 2021, "season_number": 3, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 249, "competition_id": 30, "name": "2020 / 2021", "year": 2020, "season_number": 2, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 250, "competition_id": 30, "name": "2019 / 2020", "year": 2019, "season_number": 1, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 251, "competition_id": 31, "name": "2025 / 2026", "year": 2025, "season_number": 6, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 252, "competition_id": 31, "name": "2024 / 2025", "year": 2024, "season_number": 5, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 253, "competition_id": 31, "name": "2023 / 2024", "year": 2023, "season_number": 4, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 254, "competition_id": 31, "name": "2021 / 2022", "year": 2021, "season_number": 3, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 255, "competition_id": 31, "name": "2020 / 2021", "year": 2020, "season_number": 2, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 256, "competition_id": 31, "name": "2019 / 2020", "year": 2019, "season_number": 1, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 257, "competition_id": 32, "name": "2025 / 2026", "year": 2025, "season_number": 5, "lifecycle_status": "active", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 258, "competition_id": 32, "name": "2024 / 2025", "year": 2024, "season_number": 4, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 259, "competition_id": 32, "name": "2023 / 2024", "year": 2023, "season_number": 3, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 260, "competition_id": 32, "name": "2021 / 2022", "year": 2021, "season_number": 2, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 261, "competition_id": 32, "name": "2020 / 2021", "year": 2020, "season_number": 1, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 262, "competition_id": 33, "name": "2025 / 2026", "year": 2025, "season_number": 1, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 263, "competition_id": 34, "name": "2025 / 2026", "year": 2025, "season_number": 2, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 264, "competition_id": 34, "name": "2024 / 2025", "year": 2024, "season_number": 1, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 265, "competition_id": 35, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 266, "competition_id": 35, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 267, "competition_id": 35, "name": "2015", "year": 2015, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 268, "competition_id": 35, "name": "2014", "year": 2014, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 269, "competition_id": 35, "name": "2013", "year": 2013, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 270, "competition_id": 35, "name": "2012", "year": 2012, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 271, "competition_id": 36, "name": "2025", "year": 2025, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 272, "competition_id": 36, "name": "2024", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 273, "competition_id": 36, "name": "2023", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 274, "competition_id": 36, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 275, "competition_id": 36, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 276, "competition_id": 36, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 277, "competition_id": 36, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 278, "competition_id": 37, "name": "2024 / 2025", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 279, "competition_id": 37, "name": "2021 / 2022", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 280, "competition_id": 37, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 281, "competition_id": 37, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 282, "competition_id": 37, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 283, "competition_id": 37, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 284, "competition_id": 37, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 285, "competition_id": 38, "name": "2024 / 2025", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 286, "competition_id": 38, "name": "2023 / 2024", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 287, "competition_id": 38, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 288, "competition_id": 38, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 289, "competition_id": 38, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 290, "competition_id": 38, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 291, "competition_id": 39, "name": "2024 / 2025", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 292, "competition_id": 39, "name": "2023 / 2024", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 293, "competition_id": 39, "name": "2021 / 2022", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 294, "competition_id": 39, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 295, "competition_id": 39, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 296, "competition_id": 39, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 297, "competition_id": 39, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 298, "competition_id": 39, "name": "2015", "year": 2015, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 299, "competition_id": 39, "name": "2014", "year": 2014, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 300, "competition_id": 39, "name": "2013", "year": 2013, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 301, "competition_id": 39, "name": "2012", "year": 2012, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 302, "competition_id": 39, "name": "2011", "year": 2011, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 303, "competition_id": 39, "name": "2010", "year": 2010, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 304, "competition_id": 39, "name": "2009", "year": 2009, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 305, "competition_id": 40, "name": "2024 / 2025", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 306, "competition_id": 40, "name": "2023 / 2024", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 307, "competition_id": 40, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 308, "competition_id": 40, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 309, "competition_id": 40, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 310, "competition_id": 40, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 311, "competition_id": 40, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 312, "competition_id": 41, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 313, "competition_id": 41, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 314, "competition_id": 41, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 315, "competition_id": 41, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 316, "competition_id": 42, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 317, "competition_id": 43, "name": "2024 / 2025", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 318, "competition_id": 43, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 319, "competition_id": 43, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 320, "competition_id": 43, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 321, "competition_id": 44, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 322, "competition_id": 44, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 323, "competition_id": 44, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 324, "competition_id": 44, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 325, "competition_id": 45, "name": "2024 / 2025", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 326, "competition_id": 45, "name": "2023 / 2024", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 327, "competition_id": 45, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 328, "competition_id": 45, "name": "2021 / 2022", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 329, "competition_id": 45, "name": "2020", "year": 2020, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 330, "competition_id": 45, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 331, "competition_id": 45, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 332, "competition_id": 45, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 333, "competition_id": 45, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 335, "competition_id": 46, "name": "2024 / 2025", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 336, "competition_id": 46, "name": "2023 / 2024", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 337, "competition_id": 46, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 338, "competition_id": 46, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 339, "competition_id": 46, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 340, "competition_id": 47, "name": "2023 / 2024", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 341, "competition_id": 47, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 342, "competition_id": 47, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 343, "competition_id": 47, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 344, "competition_id": 47, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 345, "competition_id": 48, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 346, "competition_id": 48, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 347, "competition_id": 49, "name": "2024 / 2025", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 348, "competition_id": 49, "name": "2023 / 2024", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 349, "competition_id": 49, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 350, "competition_id": 49, "name": "2021", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 351, "competition_id": 49, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 352, "competition_id": 49, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 353, "competition_id": 49, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 354, "competition_id": 49, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 355, "competition_id": 49, "name": "2015", "year": 2015, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 356, "competition_id": 49, "name": "2014", "year": 2014, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 357, "competition_id": 49, "name": "2013", "year": 2013, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 358, "competition_id": 50, "name": "2024 / 2025", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 359, "competition_id": 50, "name": "2023 / 2024", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 360, "competition_id": 50, "name": "2022", "year": 2022, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 361, "competition_id": 50, "name": "2021 / 2022", "year": 2021, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 362, "competition_id": 50, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 363, "competition_id": 50, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 364, "competition_id": 50, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 365, "competition_id": 50, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 366, "competition_id": 51, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 367, "competition_id": 51, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 368, "competition_id": 51, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 369, "competition_id": 52, "name": "2023 / 2024", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 370, "competition_id": 52, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 371, "competition_id": 52, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 372, "competition_id": 53, "name": "2024 / 2025", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 373, "competition_id": 53, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 374, "competition_id": 53, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 375, "competition_id": 53, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 376, "competition_id": 53, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 377, "competition_id": 54, "name": "2024 / 2025", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 378, "competition_id": 54, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 379, "competition_id": 55, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 380, "competition_id": 55, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 381, "competition_id": 56, "name": "2024 / 2025", "year": 2024, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 382, "competition_id": 56, "name": "2023 / 2024", "year": 2023, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 383, "competition_id": 56, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 384, "competition_id": 56, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 385, "competition_id": 56, "name": "2017", "year": 2017, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 386, "competition_id": 56, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 387, "competition_id": 57, "name": "2019", "year": 2019, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 388, "competition_id": 57, "name": "2018", "year": 2018, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 389, "competition_id": 57, "name": "2016", "year": 2016, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 390, "competition_id": 58, "name": "2025", "year": 2025, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 391, "competition_id": 62, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "active", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 392, "competition_id": 62, "name": "2025", "year": 2025, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 393, "competition_id": 26, "name": "2025 / 2026", "year": 2026, "season_number": null, "lifecycle_status": "active", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 394, "competition_id": 10, "name": "2026 / 2027", "year": 2027, "season_number": null, "lifecycle_status": "planned", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 395, "competition_id": 18, "name": "2026 / 2027", "year": 2027, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 396, "competition_id": 22, "name": "2026 / 2027", "year": 2027, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 397, "competition_id": 2, "name": "2026 / 2027", "year": 2027, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 398, "competition_id": 5, "name": "2026 / 2027", "year": 2027, "season_number": null, "lifecycle_status": "planned", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 399, "competition_id": 6, "name": "2026 / 2027", "year": 2027, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 400, "competition_id": 63, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": "https://www.youtube.com/watch?v=iGaGr3_OU2o"}
+{"id": 401, "competition_id": 14, "name": "2026 / 2027", "year": 2027, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 402, "competition_id": 11, "name": "2026 / 2027", "year": 2027, "season_number": null, "lifecycle_status": "planned", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 403, "competition_id": 64, "name": "2026 / 2027", "year": 2026, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 404, "competition_id": 33, "name": "2026 / 2027", "year": 2026, "season_number": 2, "lifecycle_status": "active", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 405, "competition_id": 28, "name": "2026 / 2027", "year": 2026, "season_number": 5, "lifecycle_status": "active", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 406, "competition_id": 25, "name": "2026 / 2027", "year": 2026, "season_number": 8, "lifecycle_status": "planned", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 407, "competition_id": 27, "name": "2026 / 2027", "year": 2026, "season_number": 7, "lifecycle_status": "planned", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 408, "competition_id": 29, "name": "2026 / 2027", "year": 2026, "season_number": 9, "lifecycle_status": "active", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 409, "competition_id": 31, "name": "2026 / 2027", "year": 2026, "season_number": 7, "lifecycle_status": "planned", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 410, "competition_id": 13, "name": "2026 / 2027", "year": 2027, "season_number": null, "lifecycle_status": "planned", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 411, "competition_id": 65, "name": "2026/2027", "year": 2026, "season_number": 1, "lifecycle_status": "active", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 413, "competition_id": 21, "name": "2026 / 2027", "year": 2027, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 414, "competition_id": 4, "name": "2026 / 2027", "year": 2027, "season_number": null, "lifecycle_status": "finished", "lifecycle_status_source": "manual", "group_draw_video_url": null}
+{"id": 415, "competition_id": 36, "name": "2026", "year": 2026, "season_number": null, "lifecycle_status": "active", "lifecycle_status_source": "manual", "group_draw_video_url": null}

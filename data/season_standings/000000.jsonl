@@ -1,0 +1,55 @@
+{"id": 1, "season_id": 217, "name": "FMS Argentina", "group_key": "all"}
+{"id": 2, "season_id": 218, "name": "FMS Argentina", "group_key": "all"}
+{"id": 3, "season_id": 219, "name": "Group A", "group_key": "group-a"}
+{"id": 4, "season_id": 220, "name": "FMS Argentina", "group_key": "all"}
+{"id": 5, "season_id": 221, "name": "FMS Argentina", "group_key": "all"}
+{"id": 6, "season_id": 222, "name": "FMS Argentina", "group_key": "all"}
+{"id": 7, "season_id": 223, "name": "FMS Argentina", "group_key": "all"}
+{"id": 8, "season_id": 225, "name": "FMS Caribe", "group_key": "all"}
+{"id": 9, "season_id": 226, "name": "Group A", "group_key": "group-a"}
+{"id": 10, "season_id": 227, "name": "FMS Chile", "group_key": "all"}
+{"id": 11, "season_id": 228, "name": "FMS Chile", "group_key": "all"}
+{"id": 12, "season_id": 229, "name": "FMS Chile", "group_key": "all"}
+{"id": 13, "season_id": 230, "name": "FMS Chile", "group_key": "all"}
+{"id": 14, "season_id": 231, "name": "FMS Chile", "group_key": "all"}
+{"id": 15, "season_id": 232, "name": "FMS Chile", "group_key": "all"}
+{"id": 16, "season_id": 233, "name": "FMS Colombia", "group_key": "all"}
+{"id": 17, "season_id": 234, "name": "FMS Colombia", "group_key": "all"}
+{"id": 18, "season_id": 235, "name": "FMS Colombia", "group_key": "all"}
+{"id": 19, "season_id": 236, "name": "FMS Colombia", "group_key": "all"}
+{"id": 20, "season_id": 237, "name": "standings", "group_key": "all"}
+{"id": 21, "season_id": 238, "name": "standings", "group_key": "all"}
+{"id": 22, "season_id": 239, "name": "Group A", "group_key": "group-a"}
+{"id": 23, "season_id": 240, "name": "standings", "group_key": "all"}
+{"id": 24, "season_id": 241, "name": "standings", "group_key": "all"}
+{"id": 25, "season_id": 242, "name": "standings", "group_key": "all"}
+{"id": 26, "season_id": 243, "name": "standings", "group_key": "all"}
+{"id": 27, "season_id": 244, "name": "standings", "group_key": "all"}
+{"id": 28, "season_id": 251, "name": "FMS México", "group_key": "all"}
+{"id": 29, "season_id": 252, "name": "FMS México", "group_key": "all"}
+{"id": 30, "season_id": 253, "name": "FMS México", "group_key": "all"}
+{"id": 31, "season_id": 254, "name": "FMS México", "group_key": "all"}
+{"id": 32, "season_id": 255, "name": "FMS México", "group_key": "all"}
+{"id": 33, "season_id": 256, "name": "FMS México", "group_key": "all"}
+{"id": 34, "season_id": 258, "name": "FMS Perú", "group_key": "all"}
+{"id": 35, "season_id": 259, "name": "FMS Perú", "group_key": "all"}
+{"id": 36, "season_id": 260, "name": "FMS Perú", "group_key": "all"}
+{"id": 37, "season_id": 261, "name": "FMS Perú", "group_key": "all"}
+{"id": 38, "season_id": 263, "name": "FMS World Series", "group_key": "all"}
+{"id": 39, "season_id": 264, "name": "FMS World Series", "group_key": "all"}
+{"id": 40, "season_id": 239, "name": "Group B", "group_key": "group-b"}
+{"id": 41, "season_id": 219, "name": "Group B", "group_key": "group-b"}
+{"id": 42, "season_id": 226, "name": "Group B", "group_key": "group-b"}
+{"id": 43, "season_id": 229, "name": "Group A", "group_key": "group-a"}
+{"id": 44, "season_id": 229, "name": "Group B", "group_key": "group-b"}
+{"id": 45, "season_id": 259, "name": "Group A", "group_key": "group-a"}
+{"id": 46, "season_id": 259, "name": "Group B", "group_key": "group-b"}
+{"id": 47, "season_id": 253, "name": "Group A", "group_key": "group-a"}
+{"id": 48, "season_id": 253, "name": "Group B", "group_key": "group-b"}
+{"id": 49, "season_id": 235, "name": "Group A", "group_key": "group-a"}
+{"id": 50, "season_id": 235, "name": "Group B", "group_key": "group-b"}
+{"id": 51, "season_id": 406, "name": "FMS Argentina", "group_key": null}
+{"id": 52, "season_id": 407, "name": "FMS Chile", "group_key": null}
+{"id": 53, "season_id": 408, "name": "FMS España", "group_key": null}
+{"id": 54, "season_id": 409, "name": "FMS Mexico", "group_key": null}
+{"id": 55, "season_id": 405, "name": "FMS Colombia", "group_key": null}

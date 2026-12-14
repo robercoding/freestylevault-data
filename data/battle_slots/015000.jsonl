@@ -1,0 +1,346 @@
+{"id": 15000, "battle_id": 9826, "slot": 2, "name": "Colombia", "score": 5, "team_id": 21}
+{"id": 15001, "battle_id": 9825, "slot": 2, "name": "Argentina", "score": 6, "team_id": 9}
+{"id": 15002, "battle_id": 9824, "slot": 2, "name": "Panamá", "score": 0, "team_id": 7}
+{"id": 15003, "battle_id": 9823, "slot": 2, "name": "Guatemala", "score": null, "team_id": 23}
+{"id": 15004, "battle_id": 9834, "slot": 2, "name": "Uruguay", "score": 0, "team_id": 16}
+{"id": 15005, "battle_id": 9833, "slot": 2, "name": "Nicaragua", "score": 0, "team_id": 19}
+{"id": 15006, "battle_id": 9832, "slot": 2, "name": "Costa Rica", "score": null, "team_id": 20}
+{"id": 15007, "battle_id": 9831, "slot": 2, "name": "Argentina", "score": 0, "team_id": 9}
+{"id": 15008, "battle_id": 9830, "slot": 2, "name": "Venezuela", "score": 6, "team_id": 14}
+{"id": 15009, "battle_id": 9829, "slot": 2, "name": "El Salvador", "score": 0, "team_id": 8}
+{"id": 15010, "battle_id": 9835, "slot": 1, "name": null, "score": 2, "team_id": null}
+{"id": 15011, "battle_id": 9835, "slot": 2, "name": null, "score": 0, "team_id": null}
+{"id": 15012, "battle_id": 9836, "slot": 1, "name": null, "score": 0, "team_id": null}
+{"id": 15013, "battle_id": 9836, "slot": 2, "name": null, "score": 3, "team_id": null}
+{"id": 15014, "battle_id": 9837, "slot": 1, "name": null, "score": 3, "team_id": null}
+{"id": 15015, "battle_id": 9837, "slot": 2, "name": null, "score": 0, "team_id": null}
+{"id": 15016, "battle_id": 9838, "slot": 1, "name": null, "score": 0, "team_id": null}
+{"id": 15017, "battle_id": 9838, "slot": 2, "name": null, "score": 2, "team_id": null}
+{"id": 15018, "battle_id": 9839, "slot": 1, "name": null, "score": 0, "team_id": null}
+{"id": 15019, "battle_id": 9839, "slot": 2, "name": null, "score": 3, "team_id": null}
+{"id": 15020, "battle_id": 9840, "slot": 1, "name": null, "score": 0, "team_id": null}
+{"id": 15021, "battle_id": 9840, "slot": 2, "name": null, "score": 3, "team_id": null}
+{"id": 15022, "battle_id": 9841, "slot": 1, "name": null, "score": 0, "team_id": null}
+{"id": 15023, "battle_id": 9841, "slot": 2, "name": null, "score": 3, "team_id": null}
+{"id": 15024, "battle_id": 9842, "slot": 1, "name": null, "score": 0, "team_id": null}
+{"id": 15025, "battle_id": 9842, "slot": 2, "name": null, "score": 3, "team_id": null}
+{"id": 15026, "battle_id": 9843, "slot": 1, "name": null, "score": 3, "team_id": null}
+{"id": 15027, "battle_id": 9843, "slot": 2, "name": null, "score": 0, "team_id": null}
+{"id": 15028, "battle_id": 9844, "slot": 1, "name": null, "score": 0, "team_id": null}
+{"id": 15029, "battle_id": 9844, "slot": 2, "name": null, "score": 2, "team_id": null}
+{"id": 15030, "battle_id": 9845, "slot": 1, "name": null, "score": 0, "team_id": null}
+{"id": 15031, "battle_id": 9845, "slot": 2, "name": null, "score": 3, "team_id": null}
+{"id": 15032, "battle_id": 9846, "slot": 1, "name": null, "score": 0, "team_id": null}
+{"id": 15033, "battle_id": 9846, "slot": 2, "name": null, "score": 3, "team_id": null}
+{"id": 15034, "battle_id": 9847, "slot": 1, "name": null, "score": 0, "team_id": null}
+{"id": 15035, "battle_id": 9847, "slot": 2, "name": null, "score": 2, "team_id": null}
+{"id": 15036, "battle_id": 9848, "slot": 1, "name": null, "score": 3, "team_id": null}
+{"id": 15037, "battle_id": 9848, "slot": 2, "name": null, "score": 0, "team_id": null}
+{"id": 15038, "battle_id": 9849, "slot": 1, "name": null, "score": 3, "team_id": null}
+{"id": 15039, "battle_id": 9849, "slot": 2, "name": null, "score": 0, "team_id": null}
+{"id": 15040, "battle_id": 9850, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15041, "battle_id": 9850, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15042, "battle_id": 9851, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15043, "battle_id": 9851, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15044, "battle_id": 9852, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15045, "battle_id": 9852, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15046, "battle_id": 9853, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15047, "battle_id": 9853, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15048, "battle_id": 9854, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15049, "battle_id": 9854, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15050, "battle_id": 9855, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15051, "battle_id": 9855, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15052, "battle_id": 9856, "slot": 1, "name": null, "score": 0, "team_id": null}
+{"id": 15053, "battle_id": 9856, "slot": 2, "name": null, "score": 3, "team_id": null}
+{"id": 15054, "battle_id": 9857, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15055, "battle_id": 9857, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15056, "battle_id": 9858, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15057, "battle_id": 9858, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15058, "battle_id": 9859, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15059, "battle_id": 9859, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15060, "battle_id": 9860, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15061, "battle_id": 9860, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15062, "battle_id": 9861, "slot": 1, "name": null, "score": 3, "team_id": null}
+{"id": 15063, "battle_id": 9861, "slot": 2, "name": null, "score": 0, "team_id": null}
+{"id": 15064, "battle_id": 9862, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15065, "battle_id": 9862, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15066, "battle_id": 9863, "slot": 1, "name": null, "score": 0, "team_id": null}
+{"id": 15067, "battle_id": 9863, "slot": 2, "name": null, "score": 2, "team_id": null}
+{"id": 15068, "battle_id": 9864, "slot": 1, "name": null, "score": 2, "team_id": null}
+{"id": 15069, "battle_id": 9864, "slot": 2, "name": null, "score": 0, "team_id": null}
+{"id": 15070, "battle_id": 9892, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15071, "battle_id": 9892, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15072, "battle_id": 9892, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15073, "battle_id": 9893, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15074, "battle_id": 9893, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15075, "battle_id": 9893, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15076, "battle_id": 9894, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15077, "battle_id": 9894, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15078, "battle_id": 9894, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15079, "battle_id": 9895, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15080, "battle_id": 9895, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15081, "battle_id": 9895, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15082, "battle_id": 9896, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15083, "battle_id": 9896, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15084, "battle_id": 9896, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15085, "battle_id": 9897, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15086, "battle_id": 9897, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15087, "battle_id": 9897, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15088, "battle_id": 9898, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15089, "battle_id": 9898, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15090, "battle_id": 9898, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15091, "battle_id": 9899, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15092, "battle_id": 9899, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15093, "battle_id": 9899, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15094, "battle_id": 9907, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15095, "battle_id": 9907, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15096, "battle_id": 9907, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15097, "battle_id": 9908, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15098, "battle_id": 9908, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15099, "battle_id": 9908, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15100, "battle_id": 9909, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15101, "battle_id": 9909, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15102, "battle_id": 9909, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15103, "battle_id": 9910, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15104, "battle_id": 9910, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15105, "battle_id": 9910, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15106, "battle_id": 9911, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15107, "battle_id": 9911, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15108, "battle_id": 9911, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15109, "battle_id": 9912, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15110, "battle_id": 9912, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15111, "battle_id": 9912, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15112, "battle_id": 9913, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15113, "battle_id": 9913, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15114, "battle_id": 9913, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15115, "battle_id": 9914, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15116, "battle_id": 9914, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15117, "battle_id": 9914, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15118, "battle_id": 9967, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15119, "battle_id": 9967, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15120, "battle_id": 9967, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15121, "battle_id": 9968, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15122, "battle_id": 9968, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15123, "battle_id": 9968, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15124, "battle_id": 9969, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15125, "battle_id": 9969, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15126, "battle_id": 9969, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15127, "battle_id": 9970, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15128, "battle_id": 9970, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15129, "battle_id": 9970, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15130, "battle_id": 9971, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15131, "battle_id": 9971, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15132, "battle_id": 9971, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15133, "battle_id": 9972, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15134, "battle_id": 9972, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15135, "battle_id": 9972, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15136, "battle_id": 9973, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15137, "battle_id": 9973, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15138, "battle_id": 9973, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15139, "battle_id": 9974, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15140, "battle_id": 9974, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15141, "battle_id": 9974, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15142, "battle_id": 10012, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15143, "battle_id": 10012, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15144, "battle_id": 10012, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15145, "battle_id": 10027, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15146, "battle_id": 10027, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15147, "battle_id": 10027, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15148, "battle_id": 10028, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15149, "battle_id": 10028, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15150, "battle_id": 10028, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15151, "battle_id": 10029, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15152, "battle_id": 10029, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15153, "battle_id": 10029, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15154, "battle_id": 10030, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15155, "battle_id": 10030, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15156, "battle_id": 10030, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15157, "battle_id": 10031, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15158, "battle_id": 10031, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15159, "battle_id": 10031, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15160, "battle_id": 10032, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15161, "battle_id": 10032, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15162, "battle_id": 10032, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15163, "battle_id": 10033, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15164, "battle_id": 10033, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15165, "battle_id": 10033, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15166, "battle_id": 10034, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15167, "battle_id": 10034, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15168, "battle_id": 10034, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15169, "battle_id": 10042, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15170, "battle_id": 10042, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15171, "battle_id": 10042, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15172, "battle_id": 10043, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15173, "battle_id": 10043, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15174, "battle_id": 10043, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15175, "battle_id": 10044, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15176, "battle_id": 10044, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15177, "battle_id": 10044, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15178, "battle_id": 10045, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15179, "battle_id": 10045, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15180, "battle_id": 10045, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15181, "battle_id": 10046, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15182, "battle_id": 10046, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15183, "battle_id": 10046, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15184, "battle_id": 10047, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15185, "battle_id": 10047, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15186, "battle_id": 10047, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15187, "battle_id": 10048, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15188, "battle_id": 10048, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15189, "battle_id": 10048, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15190, "battle_id": 10049, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15191, "battle_id": 10049, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15192, "battle_id": 10049, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15193, "battle_id": 10057, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15194, "battle_id": 10057, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15195, "battle_id": 10057, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15196, "battle_id": 10058, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15197, "battle_id": 10058, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15198, "battle_id": 10058, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15199, "battle_id": 10059, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15200, "battle_id": 10059, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15201, "battle_id": 10059, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15202, "battle_id": 10060, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15203, "battle_id": 10060, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15204, "battle_id": 10060, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15205, "battle_id": 10061, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15206, "battle_id": 10061, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15207, "battle_id": 10061, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15208, "battle_id": 10062, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15209, "battle_id": 10062, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15210, "battle_id": 10062, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15211, "battle_id": 10063, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15212, "battle_id": 10063, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15213, "battle_id": 10063, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15214, "battle_id": 10064, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15215, "battle_id": 10064, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15216, "battle_id": 10064, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15217, "battle_id": 10072, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15218, "battle_id": 10072, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15219, "battle_id": 10072, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15220, "battle_id": 10073, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15221, "battle_id": 10073, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15222, "battle_id": 10073, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15223, "battle_id": 10074, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15224, "battle_id": 10074, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15225, "battle_id": 10074, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15226, "battle_id": 10075, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15227, "battle_id": 10075, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15228, "battle_id": 10075, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15229, "battle_id": 10076, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15230, "battle_id": 10076, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15231, "battle_id": 10076, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15232, "battle_id": 10077, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15233, "battle_id": 10077, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15234, "battle_id": 10077, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15235, "battle_id": 10078, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15236, "battle_id": 10078, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15237, "battle_id": 10078, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15238, "battle_id": 10079, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15239, "battle_id": 10079, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15240, "battle_id": 10079, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15241, "battle_id": 10099, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15242, "battle_id": 10099, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15243, "battle_id": 10099, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15244, "battle_id": 10100, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15245, "battle_id": 10100, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15246, "battle_id": 10100, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15247, "battle_id": 10101, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15248, "battle_id": 10101, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15249, "battle_id": 10101, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15250, "battle_id": 10102, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15251, "battle_id": 10102, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15252, "battle_id": 10102, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15253, "battle_id": 10103, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15254, "battle_id": 10103, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15255, "battle_id": 10103, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15256, "battle_id": 10104, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15257, "battle_id": 10104, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15258, "battle_id": 10104, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15259, "battle_id": 10105, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15260, "battle_id": 10105, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15261, "battle_id": 10105, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15262, "battle_id": 10106, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15263, "battle_id": 10106, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15264, "battle_id": 10106, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15265, "battle_id": 10107, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15266, "battle_id": 10107, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15267, "battle_id": 10107, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15268, "battle_id": 10108, "slot": 1, "name": null, "score": null, "team_id": null}
+{"id": 15269, "battle_id": 10108, "slot": 2, "name": null, "score": null, "team_id": null}
+{"id": 15270, "battle_id": 10108, "slot": 3, "name": null, "score": null, "team_id": null}
+{"id": 15271, "battle_id": 10113, "slot": 1, "name": "Panamá", "score": null, "team_id": 7}
+{"id": 15272, "battle_id": 10113, "slot": 2, "name": "El Salvador", "score": null, "team_id": 8}
+{"id": 15273, "battle_id": 10114, "slot": 1, "name": "Perú", "score": 6, "team_id": 10}
+{"id": 15274, "battle_id": 10114, "slot": 2, "name": "Paraguay", "score": 0, "team_id": 11}
+{"id": 15275, "battle_id": 10115, "slot": 1, "name": "Costa Rica", "score": 6, "team_id": 20}
+{"id": 15276, "battle_id": 10115, "slot": 2, "name": "Honduras", "score": 0, "team_id": 18}
+{"id": 15277, "battle_id": 10116, "slot": 1, "name": "Cuba", "score": null, "team_id": 24}
+{"id": 15278, "battle_id": 10116, "slot": 2, "name": "Ecuador", "score": null, "team_id": 22}
+{"id": 15279, "battle_id": 10117, "slot": 1, "name": "Chile", "score": 6, "team_id": 17}
+{"id": 15280, "battle_id": 10117, "slot": 2, "name": "Nicaragua", "score": 0, "team_id": 19}
+{"id": 15281, "battle_id": 10118, "slot": 1, "name": "El Salvador", "score": 5, "team_id": 8}
+{"id": 15282, "battle_id": 10118, "slot": 2, "name": "Puerto Rico", "score": 1, "team_id": 6}
+{"id": 15283, "battle_id": 10119, "slot": 1, "name": "Costa Rica", "score": 6, "team_id": 20}
+{"id": 15284, "battle_id": 10119, "slot": 2, "name": "Nicaragua", "score": 0, "team_id": 19}
+{"id": 15285, "battle_id": 10120, "slot": 1, "name": "Chile", "score": 6, "team_id": 17}
+{"id": 15286, "battle_id": 10120, "slot": 2, "name": "Honduras", "score": 0, "team_id": 18}
+{"id": 15287, "battle_id": 10121, "slot": 1, "name": "Bolivia", "score": 0, "team_id": 15}
+{"id": 15288, "battle_id": 10121, "slot": 2, "name": "Uruguay", "score": 6, "team_id": 16}
+{"id": 15289, "battle_id": 10122, "slot": 1, "name": "Guatemala", "score": 6, "team_id": 23}
+{"id": 15290, "battle_id": 10122, "slot": 2, "name": "Ecuador", "score": 0, "team_id": 22}
+{"id": 15291, "battle_id": 10123, "slot": 1, "name": "Colombia", "score": null, "team_id": 21}
+{"id": 15292, "battle_id": 10123, "slot": 2, "name": "Cuba", "score": null, "team_id": 24}
+{"id": 15293, "battle_id": 10124, "slot": 1, "name": "Puerto Rico", "score": 1, "team_id": 6}
+{"id": 15294, "battle_id": 10124, "slot": 2, "name": "Panamá", "score": 5, "team_id": 7}
+{"id": 15295, "battle_id": 10125, "slot": 1, "name": "Paraguay", "score": 1, "team_id": 11}
+{"id": 15296, "battle_id": 10125, "slot": 2, "name": "República Dominicana", "score": 5, "team_id": 12}
+{"id":15297,"battle_id":10155,"slot":1,"name":null,"score":null,"team_id":null}
+{"id":15298,"battle_id":10155,"slot":2,"name":null,"score":null,"team_id":null}
+{"id":15299,"battle_id":10155,"slot":3,"name":null,"score":null,"team_id":null}
+{"id":15300,"battle_id":10156,"slot":1,"name":null,"score":null,"team_id":null}
+{"id":15301,"battle_id":10156,"slot":2,"name":null,"score":null,"team_id":null}
+{"id":15302,"battle_id":10156,"slot":3,"name":null,"score":null,"team_id":null}
+{"id":15303,"battle_id":10157,"slot":1,"name":null,"score":null,"team_id":null}
+{"id":15304,"battle_id":10157,"slot":2,"name":null,"score":null,"team_id":null}
+{"id":15305,"battle_id":10157,"slot":3,"name":null,"score":null,"team_id":null}
+{"id":15306,"battle_id":10158,"slot":1,"name":null,"score":null,"team_id":null}
+{"id":15307,"battle_id":10158,"slot":2,"name":null,"score":null,"team_id":null}
+{"id":15308,"battle_id":10158,"slot":3,"name":null,"score":null,"team_id":null}
+{"id":15309,"battle_id":10159,"slot":1,"name":null,"score":null,"team_id":null}
+{"id":15310,"battle_id":10159,"slot":2,"name":null,"score":null,"team_id":null}
+{"id":15311,"battle_id":10159,"slot":3,"name":null,"score":null,"team_id":null}
+{"id":15312,"battle_id":10160,"slot":1,"name":null,"score":null,"team_id":null}
+{"id":15313,"battle_id":10160,"slot":2,"name":null,"score":null,"team_id":null}
+{"id":15314,"battle_id":10160,"slot":3,"name":null,"score":null,"team_id":null}
+{"id":15315,"battle_id":10160,"slot":4,"name":null,"score":null,"team_id":null}
+{"id": 15316, "battle_id": 10165, "slot": 1, "name": "República Dominicana", "score": 0, "team_id": 12}
+{"id": 15317, "battle_id": 10165, "slot": 2, "name": "Chile", "score": 3, "team_id": 17}
+{"id": 15318, "battle_id": 10166, "slot": 1, "name": "México", "score": 3, "team_id": 13}
+{"id": 15319, "battle_id": 10166, "slot": 2, "name": "Guatemala", "score": 1, "team_id": 23}
+{"id": 15320, "battle_id": 10167, "slot": 1, "name": "Uruguay", "score": 1, "team_id": 16}
+{"id": 15321, "battle_id": 10167, "slot": 2, "name": "Colombia", "score": 3, "team_id": 21}
+{"id": 15322, "battle_id": 10168, "slot": 1, "name": "Panamá", "score": 2, "team_id": 7}
+{"id": 15323, "battle_id": 10168, "slot": 2, "name": "Costa Rica", "score": 3, "team_id": 20}
+{"id": 15324, "battle_id": 10169, "slot": 1, "name": "Puerto Rico", "score": 0, "team_id": 6}
+{"id": 15325, "battle_id": 10169, "slot": 2, "name": "Venezuela", "score": 3, "team_id": 14}
+{"id": 15326, "battle_id": 10170, "slot": 1, "name": "España", "score": 3, "team_id": 5}
+{"id": 15327, "battle_id": 10170, "slot": 2, "name": "Cuba", "score": 1, "team_id": 24}
+{"id": 15328, "battle_id": 10171, "slot": 1, "name": "Argentina", "score": 3, "team_id": 9}
+{"id": 15329, "battle_id": 10171, "slot": 2, "name": "Honduras", "score": 0, "team_id": 18}
+{"id": 15330, "battle_id": 10172, "slot": 1, "name": "El Salvador", "score": 1, "team_id": 8}
+{"id": 15331, "battle_id": 10172, "slot": 2, "name": "Perú", "score": 3, "team_id": 10}
+{"id": 15332, "battle_id": 10173, "slot": 1, "name": "México", "score": 3, "team_id": 13}
+{"id": 15333, "battle_id": 10173, "slot": 2, "name": "Chile", "score": 1, "team_id": 17}
+{"id": 15334, "battle_id": 10174, "slot": 1, "name": "Costa Rica", "score": 3, "team_id": 20}
+{"id": 15335, "battle_id": 10174, "slot": 2, "name": "Colombia", "score": 2, "team_id": 21}
+{"id": 15336, "battle_id": 10175, "slot": 1, "name": "España", "score": 3, "team_id": 5}
+{"id": 15337, "battle_id": 10175, "slot": 2, "name": "Venezuela", "score": 1, "team_id": 14}
+{"id": 15338, "battle_id": 10176, "slot": 1, "name": "Argentina", "score": 3, "team_id": 9}
+{"id": 15339, "battle_id": 10176, "slot": 2, "name": "Perú", "score": 0, "team_id": 10}
+{"id": 15340, "battle_id": 10177, "slot": 1, "name": "México", "score": 3, "team_id": 13}
+{"id": 15341, "battle_id": 10177, "slot": 2, "name": "Costa Rica", "score": 0, "team_id": 20}
+{"id": 15342, "battle_id": 10178, "slot": 1, "name": "España", "score": 2, "team_id": 5}
+{"id": 15343, "battle_id": 10178, "slot": 2, "name": "Argentina", "score": 3, "team_id": 9}
+{"id": 15344, "battle_id": 10179, "slot": 1, "name": "Argentina", "score": 5, "team_id": 9}
+{"id": 15345, "battle_id": 10179, "slot": 2, "name": "México", "score": 1, "team_id": 13}

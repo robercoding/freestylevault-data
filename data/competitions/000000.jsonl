@@ -1,0 +1,65 @@
+{"id": 1, "name": "Red Bull Batalla 5 vidas", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 2, "name": "Red Bull Batalla Argentina", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 3, "name": "Red Bull Batalla Bolivia", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 4, "name": "Red Bull Batalla Centroamérica", "tier": 3, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 5, "name": "Red Bull Batalla Chile", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 6, "name": "Red Bull Batalla Colombia", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 7, "name": "Red Bull Batalla Costa Rica", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 8, "name": "Red Bull Batalla Cuba", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 9, "name": "Red Bull Batalla Ecuador", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 10, "name": "Red Bull Batalla España", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 11, "name": "Red Bull Batalla Estados Unidos", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 12, "name": "Red Bull Batalla Guatemala", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 13, "name": "Red Bull Batalla Internacional", "tier": 1, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 14, "name": "Red Bull Batalla México", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 15, "name": "Red Bull Batalla Nueva historia", "tier": 3, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 16, "name": "Red Bull Batalla Panamá", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 17, "name": "Red Bull Batalla Paraguay", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 18, "name": "Red Bull Batalla Perú", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 19, "name": "Red Bull Batalla Puerto Rico", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 20, "name": "Red Bull Batalla República Dominicana", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 21, "name": "Red Bull Batalla Sudamérica", "tier": 3, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 22, "name": "Red Bull Batalla Torneo de plazas", "tier": 3, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 23, "name": "Red Bull Batalla Uruguay", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 24, "name": "Red Bull Batalla Venezuela", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 25, "name": "FMS Argentina", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@fms_argentina", "parent_competition_id": 60}
+{"id": 26, "name": "FMS Caribe", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@fms_caribe", "parent_competition_id": 60}
+{"id": 27, "name": "FMS Chile", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@fms_chile", "parent_competition_id": 60}
+{"id": 28, "name": "FMS Colombia", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@fmscolombia", "parent_competition_id": 60}
+{"id": 29, "name": "FMS España", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@fms_espana", "parent_competition_id": 60}
+{"id": 30, "name": "FMS Internacional", "tier": 1, "youtube_channel_url": "https://www.youtube.com/@UrbanRoosters", "parent_competition_id": 60}
+{"id": 31, "name": "FMS México", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@fms_mexico", "parent_competition_id": 60}
+{"id": 32, "name": "FMS Perú", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@fms_peru", "parent_competition_id": 60}
+{"id": 33, "name": "FMS Under", "tier": 4, "youtube_channel_url": "https://www.youtube.com/@UrbanRoosters", "parent_competition_id": 60}
+{"id": 34, "name": "FMS World Series", "tier": 1, "youtube_channel_url": null, "parent_competition_id": 60}
+{"id": 35, "name": "El Quinto Escalón", "tier": 2, "youtube_channel_url": null, "parent_competition_id": null}
+{"id": 36, "name": "General Rap", "tier": 2, "youtube_channel_url": null, "parent_competition_id": null}
+{"id": 37, "name": "BDM Argentina", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 38, "name": "BDM Bolivia", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 39, "name": "BDM Chile", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 40, "name": "BDM Colombia", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 41, "name": "BDM Costa Rica", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 42, "name": "BDM Cuba", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 43, "name": "BDM Ecuador", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 44, "name": "BDM El Salvador", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 45, "name": "BDM España", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 46, "name": "BDM Estados Unidos", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 47, "name": "BDM Guatemala", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 48, "name": "BDM Honduras", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 49, "name": "BDM Internacional", "tier": 1, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 50, "name": "BDM México", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 51, "name": "BDM Panamá", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 52, "name": "BDM Paraguay", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 53, "name": "BDM Perú", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 54, "name": "BDM Puerto Rico", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 55, "name": "BDM República Dominicana", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 56, "name": "BDM Uruguay", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 57, "name": "BDM Venezuela", "tier": 2, "youtube_channel_url": null, "parent_competition_id": 59}
+{"id": 58, "name": "Cashflow", "tier": 4, "youtube_channel_url": null, "parent_competition_id": null}
+{"id": 59, "name": "BDM", "tier": 3, "youtube_channel_url": null, "parent_competition_id": null}
+{"id": 60, "name": "FMS", "tier": 3, "youtube_channel_url": null, "parent_competition_id": null}
+{"id": 61, "name": "Red Bull Batalla", "tier": 3, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": null}
+{"id": 62, "name": "FU", "tier": 1, "youtube_channel_url": "https://www.youtube.com/@UrbanRoosters", "parent_competition_id": null}
+{"id": 63, "name": "Freestyle World Cup", "tier": 1, "youtube_channel_url": null, "parent_competition_id": 60}
+{"id": 64, "name": "Mundial por equipos", "tier": 1, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
+{"id": 65, "name": "Royal League", "tier": 2, "youtube_channel_url": null, "parent_competition_id": null}
