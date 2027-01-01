@@ -1,10 +1,10 @@
 {"id": 15000, "battle_id": 9826, "slot": 2, "name": "Colombia", "score": 5, "team_id": 21}
 {"id": 15001, "battle_id": 9825, "slot": 2, "name": "Argentina", "score": 6, "team_id": 9}
 {"id": 15002, "battle_id": 9824, "slot": 2, "name": "Panamá", "score": 0, "team_id": 7}
-{"id": 15003, "battle_id": 9823, "slot": 2, "name": "Guatemala", "score": null, "team_id": 23}
+{"id": 15003, "battle_id": 9823, "slot": 2, "name": "Guatemala", "score": 4, "team_id": 23}
 {"id": 15004, "battle_id": 9834, "slot": 2, "name": "Uruguay", "score": 0, "team_id": 16}
 {"id": 15005, "battle_id": 9833, "slot": 2, "name": "Nicaragua", "score": 0, "team_id": 19}
-{"id": 15006, "battle_id": 9832, "slot": 2, "name": "Costa Rica", "score": null, "team_id": 20}
+{"id": 15006, "battle_id": 9832, "slot": 2, "name": "Costa Rica", "score": 3, "team_id": 20}
 {"id": 15007, "battle_id": 9831, "slot": 2, "name": "Argentina", "score": 0, "team_id": 9}
 {"id": 15008, "battle_id": 9830, "slot": 2, "name": "Venezuela", "score": 6, "team_id": 14}
 {"id": 15009, "battle_id": 9829, "slot": 2, "name": "El Salvador", "score": 0, "team_id": 8}
@@ -269,14 +269,14 @@
 {"id": 15268, "battle_id": 10108, "slot": 1, "name": null, "score": null, "team_id": null}
 {"id": 15269, "battle_id": 10108, "slot": 2, "name": null, "score": null, "team_id": null}
 {"id": 15270, "battle_id": 10108, "slot": 3, "name": null, "score": null, "team_id": null}
-{"id": 15271, "battle_id": 10113, "slot": 1, "name": "Panamá", "score": null, "team_id": 7}
-{"id": 15272, "battle_id": 10113, "slot": 2, "name": "El Salvador", "score": null, "team_id": 8}
+{"id": 15271, "battle_id": 10113, "slot": 1, "name": "Panamá", "score": 4, "team_id": 7}
+{"id": 15272, "battle_id": 10113, "slot": 2, "name": "El Salvador", "score": 3, "team_id": 8}
 {"id": 15273, "battle_id": 10114, "slot": 1, "name": "Perú", "score": 6, "team_id": 10}
 {"id": 15274, "battle_id": 10114, "slot": 2, "name": "Paraguay", "score": 0, "team_id": 11}
 {"id": 15275, "battle_id": 10115, "slot": 1, "name": "Costa Rica", "score": 6, "team_id": 20}
 {"id": 15276, "battle_id": 10115, "slot": 2, "name": "Honduras", "score": 0, "team_id": 18}
-{"id": 15277, "battle_id": 10116, "slot": 1, "name": "Cuba", "score": null, "team_id": 24}
-{"id": 15278, "battle_id": 10116, "slot": 2, "name": "Ecuador", "score": null, "team_id": 22}
+{"id": 15277, "battle_id": 10116, "slot": 1, "name": "Cuba", "score": 4, "team_id": 24}
+{"id": 15278, "battle_id": 10116, "slot": 2, "name": "Ecuador", "score": 3, "team_id": 22}
 {"id": 15279, "battle_id": 10117, "slot": 1, "name": "Chile", "score": 6, "team_id": 17}
 {"id": 15280, "battle_id": 10117, "slot": 2, "name": "Nicaragua", "score": 0, "team_id": 19}
 {"id": 15281, "battle_id": 10118, "slot": 1, "name": "El Salvador", "score": 5, "team_id": 8}
@@ -289,8 +289,8 @@
 {"id": 15288, "battle_id": 10121, "slot": 2, "name": "Uruguay", "score": 6, "team_id": 16}
 {"id": 15289, "battle_id": 10122, "slot": 1, "name": "Guatemala", "score": 6, "team_id": 23}
 {"id": 15290, "battle_id": 10122, "slot": 2, "name": "Ecuador", "score": 0, "team_id": 22}
-{"id": 15291, "battle_id": 10123, "slot": 1, "name": "Colombia", "score": null, "team_id": 21}
-{"id": 15292, "battle_id": 10123, "slot": 2, "name": "Cuba", "score": null, "team_id": 24}
+{"id": 15291, "battle_id": 10123, "slot": 1, "name": "Colombia", "score": 3, "team_id": 21}
+{"id": 15292, "battle_id": 10123, "slot": 2, "name": "Cuba", "score": 4, "team_id": 24}
 {"id": 15293, "battle_id": 10124, "slot": 1, "name": "Puerto Rico", "score": 1, "team_id": 6}
 {"id": 15294, "battle_id": 10124, "slot": 2, "name": "Panamá", "score": 5, "team_id": 7}
 {"id": 15295, "battle_id": 10125, "slot": 1, "name": "Paraguay", "score": 1, "team_id": 11}
