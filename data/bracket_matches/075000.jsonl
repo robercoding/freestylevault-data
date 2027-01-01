@@ -177,3 +177,18 @@
 {"id": 75176, "bracket_id": 411, "round_key": "semifinals", "round_index": 2, "match_index": 0, "side": "left", "next_match_id": null, "seed1_person_id": 1352, "seed2_person_id": 915, "battle_id": 6065}
 {"id": 75177, "bracket_id": 411, "round_key": "semifinals", "round_index": 2, "match_index": 1, "side": "right", "next_match_id": null, "seed1_person_id": 1280, "seed2_person_id": 2267, "battle_id": 6066}
 {"id": 75178, "bracket_id": 411, "round_key": "final", "round_index": 3, "match_index": 0, "side": null, "next_match_id": null, "seed1_person_id": 915, "seed2_person_id": 2267, "battle_id": 6064}
+{"id":75179,"bracket_id":480,"round_key":"final","round_index":3,"match_index":0,"side":null,"next_match_id":null,"seed1_person_id":4030,"seed2_person_id":3549,"battle_id":10222}
+{"id":75180,"bracket_id":480,"round_key":"semifinals","round_index":2,"match_index":0,"side":"left","next_match_id":75179,"seed1_person_id":3096,"seed2_person_id":4030,"battle_id":10221}
+{"id":75181,"bracket_id":480,"round_key":"semifinals","round_index":2,"match_index":1,"side":"right","next_match_id":75179,"seed1_person_id":4214,"seed2_person_id":3549,"battle_id":10212}
+{"id":75182,"bracket_id":480,"round_key":"quarterfinals","round_index":1,"match_index":0,"side":"left","next_match_id":75180,"seed1_person_id":3096,"seed2_person_id":4370,"battle_id":10219}
+{"id":75183,"bracket_id":480,"round_key":"quarterfinals","round_index":1,"match_index":1,"side":"left","next_match_id":75180,"seed1_person_id":4187,"seed2_person_id":4030,"battle_id":10220}
+{"id":75184,"bracket_id":480,"round_key":"quarterfinals","round_index":1,"match_index":2,"side":"right","next_match_id":75181,"seed1_person_id":4321,"seed2_person_id":4214,"battle_id":10211}
+{"id":75185,"bracket_id":480,"round_key":"quarterfinals","round_index":1,"match_index":3,"side":"right","next_match_id":75181,"seed1_person_id":3548,"seed2_person_id":3549,"battle_id":10210}
+{"id":75186,"bracket_id":480,"round_key":"round_of_16","round_index":0,"match_index":0,"side":"left","next_match_id":75182,"seed1_person_id":3096,"seed2_person_id":4317,"battle_id":10208}
+{"id":75187,"bracket_id":480,"round_key":"round_of_16","round_index":0,"match_index":1,"side":"left","next_match_id":75182,"seed1_person_id":4370,"seed2_person_id":3328,"battle_id":10214}
+{"id":75188,"bracket_id":480,"round_key":"round_of_16","round_index":0,"match_index":2,"side":"left","next_match_id":75183,"seed1_person_id":4187,"seed2_person_id":4374,"battle_id":10218}
+{"id":75189,"bracket_id":480,"round_key":"round_of_16","round_index":0,"match_index":3,"side":"left","next_match_id":75183,"seed1_person_id":4319,"seed2_person_id":4030,"battle_id":10217}
+{"id":75190,"bracket_id":480,"round_key":"round_of_16","round_index":0,"match_index":4,"side":"right","next_match_id":75184,"seed1_person_id":4321,"seed2_person_id":4184,"battle_id":10209}
+{"id":75191,"bracket_id":480,"round_key":"round_of_16","round_index":0,"match_index":5,"side":"right","next_match_id":75184,"seed1_person_id":4214,"seed2_person_id":4372,"battle_id":10215}
+{"id":75192,"bracket_id":480,"round_key":"round_of_16","round_index":0,"match_index":6,"side":"right","next_match_id":75185,"seed1_person_id":3548,"seed2_person_id":4373,"battle_id":10216}
+{"id":75193,"bracket_id":480,"round_key":"round_of_16","round_index":0,"match_index":7,"side":"right","next_match_id":75185,"seed1_person_id":4320,"seed2_person_id":3549,"battle_id":10213}

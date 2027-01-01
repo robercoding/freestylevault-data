@@ -198,7 +198,7 @@ CREATE TABLE battles (
     mc1_id INTEGER,
     mc2_id INTEGER,
     battle_format TEXT,
-    matchday_block INTEGER,
+    event_block INTEGER,
     display_order INTEGER,
     winner_id INTEGER,
     winner_slot_id INTEGER,
@@ -403,4 +403,13 @@ CREATE TABLE official_instagram_profiles (
     PRIMARY KEY (competition_id, handle),
     CHECK (length(handle) BETWEEN 1 AND 30 AND handle NOT GLOB '*[^A-Za-z0-9._]*'),
     CHECK (profile_url = 'https://www.instagram.com/' || handle || '/')
+) STRICT;
+CREATE TABLE battle_audience_votes (
+    battle_id INTEGER NOT NULL REFERENCES battles(id),
+    ballot_no INTEGER NOT NULL CHECK (ballot_no >= 1),
+    vote TEXT NOT NULL CHECK (vote IN ('mc1', 'mc2', 'replica')),
+    percentage REAL CHECK (percentage BETWEEN 0 AND 100),
+    source_url TEXT NOT NULL CHECK (length(trim(source_url)) > 0),
+    video_offset_sec INTEGER CHECK (video_offset_sec >= 0),
+    PRIMARY KEY (battle_id, ballot_no)
 ) STRICT;

@@ -63,3 +63,4 @@
 {"id": 63, "name": "Freestyle World Cup", "tier": 1, "youtube_channel_url": null, "parent_competition_id": 60}
 {"id": 64, "name": "Mundial por equipos", "tier": 1, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
 {"id": 65, "name": "Royal League", "tier": 2, "youtube_channel_url": null, "parent_competition_id": null}
+{"id": 66, "name": "Red Bull Batalla Gazir contra todos", "tier": 2, "youtube_channel_url": "https://www.youtube.com/@RedBullBatalla", "parent_competition_id": 61}
