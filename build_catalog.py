@@ -1,5 +1,4 @@
 """Compile the editorial JSON Lines files into a versioned SQLite download."""
-from collections import Counter, defaultdict
 import hashlib
 import json
 import re
@@ -59,51 +58,6 @@ def part_name(key):
     return "records.jsonl"
 
 
-def build_royal_standings(db):
-    season = 411
-    table_id = 1000000
-    records = db.execute("""
-        SELECT b.id, b.mc1_id, b.mc2_id, b.winner_id, b.replica_count,
-               b.standings_override
-        FROM battles b JOIN events e ON e.id = b.event_id
-        WHERE e.season_id = ? AND e.event_type = 'matchday'
-          AND b.battle_format = 'solo'
-          AND lower(coalesce(b.round_key, '')) <> 'exhibition'
-          AND lower(coalesce(b.round_label, '')) NOT IN ('exhibition', 'exhibición')
-          AND lower(coalesce(e.event_semantics_key, '')) <> 'exhibition'
-    """, (season,))
-    totals = defaultdict(Counter)
-    for battle, left, right, winner, replicas, override in records:
-        if override == 'no_contest' or winner is None or replicas is None:
-            continue
-        if override or None in (left, right) or left == right or winner not in (left, right) or replicas < 0:
-            raise ValueError(f"Royal League battle {battle}: review result before awarding points")
-        loser = right if winner == left else left
-        totals[winner]['wins_after_replica' if replicas else 'wins'] += 1
-        totals[loser]['losses_after_replica' if replicas else 'losses'] += 1
-        totals[winner]['points'] += 2 if replicas else 3
-        totals[loser]['points'] += 1 if replicas else 0
-    if not totals:
-        return
-    if db.execute("SELECT 1 FROM season_standings WHERE season_id=?", (season,)).fetchone():
-        raise ValueError("Royal League season 1 has editorial standings: reconcile before building")
-    db.execute("INSERT INTO season_standings (id, season_id, name, group_key) VALUES (?, ?, ?, 'all')",
-               (table_id, season, 'Royal League · Estimación provisional'))
-    last_points = None
-    for index, person in enumerate(sorted(totals, key=lambda p: (-totals[p]['points'], p)), 1):
-        row = totals[person]
-        if row['points'] != last_points:
-            position = index
-            last_points = row['points']
-        results = [row[key] for key in ('wins', 'wins_after_replica', 'losses', 'losses_after_replica')]
-        db.execute("""
-            INSERT INTO season_standings_entries
-                (id, season_standings_id, person_id, position, points, battles_fought,
-                 wins, wins_after_replica, losses, losses_after_replica)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-        """, (table_id + person, table_id, person, position, row['points'], sum(results), *results))
-
-
 def build(path):
     with sqlite3.connect(path) as db:
         db.execute("PRAGMA foreign_keys=ON")
@@ -145,7 +99,6 @@ def build(path):
         """).fetchone()
         if invalid:
             raise ValueError(f"Unsupported audience ballot for battle {invalid[0]}")
-        build_royal_standings(db)
         for table in tables:
             counts[table] = db.execute(f"SELECT count(*) FROM {table}").fetchone()[0]
         duplicate = db.execute("SELECT name_normalized FROM persons WHERE name_normalized IS NOT NULL GROUP BY name_normalized HAVING count(*) > 1 LIMIT 1").fetchone()
