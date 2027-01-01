@@ -519,8 +519,10 @@
 {"season_id": 407, "person_id": 662, "role": "roster", "group_key": null, "status": "active", "retired_after_matchday": null, "replaces_person_id": null, "active_from_matchday": null}
 {"season_id": 407, "person_id": 686, "role": "roster", "group_key": null, "status": "active", "retired_after_matchday": null, "replaces_person_id": null, "active_from_matchday": null}
 {"season_id": 407, "person_id": 2991, "role": "roster", "group_key": null, "status": "active", "retired_after_matchday": null, "replaces_person_id": null, "active_from_matchday": null}
+{"season_id": 407, "person_id": 2995, "role": "extra", "group_key": null, "status": "active", "retired_after_matchday": null, "replaces_person_id": null, "active_from_matchday": 2}
 {"season_id": 407, "person_id": 3052, "role": "roster", "group_key": null, "status": "active", "retired_after_matchday": null, "replaces_person_id": null, "active_from_matchday": 1}
 {"season_id": 407, "person_id": 3975, "role": "roster", "group_key": null, "status": "active", "retired_after_matchday": null, "replaces_person_id": null, "active_from_matchday": null}
+{"season_id": 407, "person_id": 4449, "role": "extra", "group_key": null, "status": "active", "retired_after_matchday": null, "replaces_person_id": null, "active_from_matchday": 2}
 {"season_id": 408, "person_id": 1, "role": "roster", "group_key": null, "status": "active", "retired_after_matchday": null, "replaces_person_id": null, "active_from_matchday": null}
 {"season_id": 408, "person_id": 13, "role": "roster", "group_key": null, "status": "active", "retired_after_matchday": null, "replaces_person_id": null, "active_from_matchday": null}
 {"season_id": 408, "person_id": 15, "role": "roster", "group_key": null, "status": "active", "retired_after_matchday": null, "replaces_person_id": null, "active_from_matchday": null}

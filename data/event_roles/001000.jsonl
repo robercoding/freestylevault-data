@@ -229,6 +229,13 @@
 {"event_id": 1085, "person_id": 500, "role": "judge"}
 {"event_id": 1085, "person_id": 536, "role": "judge"}
 {"event_id": 1085, "person_id": 546, "role": "judge"}
+{"event_id": 1086, "person_id": 45, "role": "dj"}
+{"event_id": 1086, "person_id": 470, "role": "judge"}
+{"event_id": 1086, "person_id": 471, "role": "judge"}
+{"event_id": 1086, "person_id": 473, "role": "host"}
+{"event_id": 1086, "person_id": 500, "role": "judge"}
+{"event_id": 1086, "person_id": 536, "role": "judge"}
+{"event_id": 1086, "person_id": 546, "role": "judge"}
 {"event_id": 1087, "person_id": 31, "role": "dj"}
 {"event_id": 1087, "person_id": 1277, "role": "judge"}
 {"event_id": 1087, "person_id": 1291, "role": "judge"}
