@@ -15,3 +15,13 @@ El catálogo contiene 9.953 batallas y 4.019 perfiles. Para generar SQLite y el 
 En el esquema v5, `battles.event_block` sustituye a `matchday_block`. Es un entero positivo que agrupa cruces dentro del mismo evento. Si está vacío, el bloque se desconoce o no corresponde. El orden de los cruces lo indica `display_order`.
 
 Los eventos con `event_semantics_key = 'world_record'` se presentan en el historial y quedan fuera de las estadísticas competitivas de los participantes y del jurado.
+
+## Colaborar
+
+Trabaja desde `develop` y abre una pull request con los cambios en JSON Lines. Mantén una fila por línea, el orden por clave y las claves existentes. Usa únicamente fuentes oficiales del organizador o la competición. Enlaza la publicación o el vídeo con el minuto correspondiente, explica las diferencias y deja los datos sin confirmar en revisión. Las peticiones de réplica del jurado no cuentan como rondas disputadas. No publiques credenciales, material privado ni enlaces temporales.
+
+## Validación y versiones
+
+**Build editorial catalog** valida los cambios, reconstruye SQLite y adjunta el manifiesto con los recuentos, el commit y SHA-256. Para descargar una versión estable consulta [Releases](https://github.com/robercoding/freestylevault-data/releases). Los cambios de `develop` pueden estar pendientes de publicación.
+
+Tras comprobar el artefacto en staging, los mantenedores ejecutan **Publish editorial catalog** desde `develop` con la etiqueta, el identificador de la compilación validada y un resumen. Se distribuye el mismo archivo comprobado. El esquema v4 se conserva únicamente para lectores históricos.

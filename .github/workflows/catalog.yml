@@ -1,0 +1,36 @@
+name: Build editorial catalog
+on:
+  pull_request:
+    paths:
+      - 'data/**'
+      - 'schema/**'
+      - 'build_catalog.py'
+      - '.github/workflows/catalog.yml'
+  push:
+    paths:
+      - 'data/**'
+      - 'schema/**'
+      - 'build_catalog.py'
+      - '.github/workflows/catalog.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    # Same-repository changes already build on push, including the integration branch.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 build_catalog.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: editorial-catalog
+          path: |
+            dist/catalog.sqlite
+            dist/manifest.json
+          if-no-files-found: error
+          retention-days: 14
