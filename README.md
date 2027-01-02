@@ -25,3 +25,11 @@ Trabaja desde `develop` y abre una pull request con los cambios en JSON Lines. M
 **Build editorial catalog** valida los cambios, reconstruye SQLite y adjunta el manifiesto con los recuentos, el commit y SHA-256. Para descargar una versión estable consulta [Releases](https://github.com/robercoding/freestylevault-data/releases). Los cambios de `develop` pueden estar pendientes de publicación.
 
 Tras comprobar el artefacto en staging, los mantenedores ejecutan **Publish editorial catalog** desde `develop` con la etiqueta, el identificador de la compilación validada y un resumen. Se distribuye el mismo archivo comprobado. El esquema v4 se conserva únicamente para lectores históricos.
+
+## Esquema v6 · Votaciones
+
+Una batalla puede tener varias votaciones. En los datos editoriales usa IDs positivos estables en `battle_voting_sessions`. El orden y la fase son independientes. El último momento puede ser un parcial de un formato acumulativo. Solo usa `effect=decisive` si esa decisión otorga la victoria global. Un orden, efecto o marcador desconocido no se deduce de los PTB.
+
+En `battle_voting_results` registra los lados elegibles con los IDs de `battle_slots` y el valor publicado en la unidad de la sesión cuando se conozca. En `battle_judge_votes` registra una elección por juez y votación, con procedencia. Una petición de réplica no cuenta como voto a un lado.
+
+Para conservar la compatibilidad, la compilación genera las votaciones finales históricas a partir de las elecciones no nulas de `battle_judges`. Reserva el ID negativo de la batalla para esa proyección y corrige el voto original solo en `battle_judges`. Los PTB y el voto del público mantienen sus tablas. No sumes el resumen histórico a los votos por sesión. La procedencia original del voto histórico se consulta en la fila de juez de la batalla, que puede documentar también tarjetas.

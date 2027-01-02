@@ -413,3 +413,45 @@ CREATE TABLE battle_audience_votes (
     video_offset_sec INTEGER CHECK (video_offset_sec >= 0),
     PRIMARY KEY (battle_id, ballot_no)
 ) STRICT;
+
+CREATE UNIQUE INDEX voting_slot_owner ON battle_slots(battle_id,id);
+
+CREATE TABLE battle_voting_sessions (
+    id INTEGER PRIMARY KEY,
+    battle_id INTEGER NOT NULL REFERENCES battles(id),
+    sequence INTEGER CHECK(sequence > 0),
+    phase TEXT NOT NULL CHECK(phase IN ('unknown','regulation','format_round','replica')),
+    is_terminal INTEGER CHECK(is_terminal IN (0,1)),
+    effect TEXT NOT NULL CHECK(effect IN ('unknown','round','aggregate','elimination','decisive','tiebreak')),
+    unit TEXT CHECK(unit IN ('votes','points','percentage','rounds')),
+    source_url TEXT,
+    video_offset_ms INTEGER CHECK(video_offset_ms IS NULL OR (video_offset_ms >= 0 AND source_url IS NOT NULL)),
+    UNIQUE(battle_id,sequence),
+    UNIQUE(battle_id,id),
+    CHECK(id > 0 OR (id = -battle_id AND is_terminal IS 1))
+) STRICT;
+
+CREATE UNIQUE INDEX one_terminal_vote ON battle_voting_sessions(battle_id) WHERE is_terminal=1;
+CREATE UNIQUE INDEX one_decisive_vote ON battle_voting_sessions(battle_id) WHERE effect='decisive';
+
+CREATE TABLE battle_voting_results (
+    session_id INTEGER NOT NULL,
+    slot_id INTEGER NOT NULL,
+    battle_id INTEGER NOT NULL,
+    value REAL CHECK(value >= 0),
+    PRIMARY KEY(session_id,slot_id),
+    FOREIGN KEY(battle_id,session_id) REFERENCES battle_voting_sessions(battle_id,id),
+    FOREIGN KEY(battle_id,slot_id) REFERENCES battle_slots(battle_id,id)
+) STRICT;
+
+CREATE TABLE battle_judge_votes (
+    session_id INTEGER NOT NULL REFERENCES battle_voting_sessions(id),
+    judge_id INTEGER NOT NULL REFERENCES persons(id),
+    kind TEXT NOT NULL CHECK(kind IN ('side','replica','abstain','unknown')),
+    slot_id INTEGER,
+    method TEXT NOT NULL CHECK(method IN ('legacy','observed','published','derived')),
+    source_url TEXT,
+    PRIMARY KEY(session_id,judge_id),
+    CHECK((kind='side')=(slot_id IS NOT NULL)),
+    FOREIGN KEY(session_id,slot_id) REFERENCES battle_voting_results(session_id,slot_id)
+) STRICT;

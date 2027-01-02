@@ -58,6 +58,41 @@ def part_name(key):
     return "records.jsonl"
 
 
+def materialize_votes(db):
+    """Keep legacy verdicts single-sourced. Positive session IDs are editorial."""
+    if db.execute("SELECT 1 FROM battle_voting_sessions WHERE id<=0").fetchone():
+        raise ValueError("Non-positive session IDs are reserved")
+    db.execute("""INSERT INTO battle_voting_sessions(id,battle_id,phase,is_terminal,effect)
+                  SELECT DISTINCT -battle_id,battle_id,'unknown',1,'unknown'
+                  FROM battle_judges WHERE vote IS NOT NULL""")
+    db.execute("""INSERT INTO battle_voting_results(session_id,slot_id,battle_id)
+                  SELECT v.id,s.id,v.battle_id FROM battle_voting_sessions v
+                  JOIN battle_slots s ON s.battle_id=v.battle_id WHERE v.id<0""")
+    db.execute("""INSERT INTO battle_judge_votes(session_id,judge_id,kind,slot_id,method)
+                  SELECT -j.battle_id,j.judge_id,
+                         CASE WHEN j.vote='replica' THEN 'replica' ELSE 'side' END,
+                         s.id,'legacy'
+                  FROM battle_judges j JOIN battles b ON b.id=j.battle_id
+                  LEFT JOIN battle_slots s ON s.battle_id=b.id AND s.slot=CASE
+                     WHEN j.vote='mc1' OR j.vote=CAST(b.mc1_id AS TEXT) THEN 1
+                     WHEN j.vote='mc2' OR j.vote=CAST(b.mc2_id AS TEXT) THEN 2 END
+                  WHERE j.vote IS NOT NULL""")
+    if db.execute("""SELECT 1 FROM battle_voting_sessions s
+                     LEFT JOIN battle_voting_results r ON r.session_id=s.id
+                     GROUP BY s.id HAVING count(r.slot_id)<2 LIMIT 1""").fetchone():
+        raise ValueError("Voting session requires at least two eligible sides")
+    if db.execute("""SELECT 1 FROM battle_judge_votes v
+                     JOIN battle_voting_sessions s ON s.id=v.session_id
+                     JOIN battle_slots b ON b.battle_id=s.battle_id
+                     JOIN battle_slot_members m ON m.battle_slot_id=b.id AND m.person_id=v.judge_id
+                     LIMIT 1""").fetchone():
+        raise ValueError("A participant cannot judge their own battle")
+    if db.execute("""SELECT 1 FROM battle_voting_sessions t JOIN battle_voting_sessions s
+                     ON t.battle_id=s.battle_id AND s.sequence>t.sequence
+                     WHERE t.is_terminal=1 LIMIT 1""").fetchone():
+        raise ValueError("Session after final vote")
+
+
 def build(path):
     with sqlite3.connect(path) as db:
         db.execute("PRAGMA foreign_keys=ON")
@@ -99,6 +134,7 @@ def build(path):
         """).fetchone()
         if invalid:
             raise ValueError(f"Unsupported audience ballot for battle {invalid[0]}")
+        materialize_votes(db)
         for table in tables:
             counts[table] = db.execute(f"SELECT count(*) FROM {table}").fetchone()[0]
         duplicate = db.execute("SELECT name_normalized FROM persons WHERE name_normalized IS NOT NULL GROUP BY name_normalized HAVING count(*) > 1 LIMIT 1").fetchone()
@@ -117,7 +153,7 @@ def main():
     with tempfile.TemporaryDirectory(dir=out) as tmp:
         catalog = Path(tmp) / "catalog.sqlite"
         counts = build(catalog)
-        manifest = {"schema_version": 5, "coverage": "all_competitions",
+        manifest = {"schema_version": 6, "coverage": "all_competitions",
                     "git_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
                     "sha256": hashlib.sha256(catalog.read_bytes()).hexdigest(), "counts": counts}
         manifest_file = Path(tmp) / "manifest.json"
